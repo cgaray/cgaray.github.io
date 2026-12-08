@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Christopher Garay</title>
-<meta name="description" content="Christopher Garay works on computational biology: genome-scale metabolic modeling and the optimization solvers underneath it.">
+<meta name="description" content="Christopher Garay is a computational biologist in Boston working on biobank-scale data, metabolic modeling and optimization solvers.">
 <style>
   :root {
     --bg: #fbfaf7; --fg: #1d1f1e; --muted: #5f6661; --rule: #dedbd2; --accent: #1f6f54;
@@ -47,48 +47,37 @@
   <h1>Christopher Garay</h1>
   <p class="where">Boston, MA</p>
 
-  <p class="lede">I work on computational biology, mostly genome-scale metabolic modeling: predicting what a cell's metabolism is doing from its reaction network and its gene expression data.</p>
-  <p>Those predictions come from linear and mixed-integer programs, often thousands of them for a single analysis, so I also build the solvers underneath.</p>
+  <p class="lede">I'm a computational biologist. I work at <a href="https://www.paradigm4.com">Paradigm4</a> on tools that make biobank-scale phenotypic and clinical genomic data easier for researchers to use.</p>
+  <p>I also work on genome-scale metabolic modeling and the linear and mixed-integer programming solvers it depends on.</p>
 
   <h2>Computational biology</h2>
 
   <div class="item">
-    <h3>Biobank-scale data at Paradigm4</h3>
-    <p>At <a href="https://www.paradigm4.com">Paradigm4</a>, I work on tools that make biobank-scale data, phenotypic and clinical genomic, more accessible to researchers.</p>
-  </div>
-
-  <div class="item">
     <h3>Metabolic modeling in Rust <span class="tag">in progress</span></h3>
-    <p>A constraint-based modeling toolkit: flux balance analysis, flux variability analysis, gene and reaction deletions, and integration of expression data, with a command line and Python bindings. Not public yet.</p>
+    <p>A constraint-based modeling toolkit with flux balance analysis, flux variability analysis, gene and reaction deletions, and expression integration. It has a command line and Python bindings. Not public yet.</p>
   </div>
 
   <div class="item">
     <h3>Transcriptomics on genome-scale models <span class="tag">in progress</span></h3>
-    <p>Methods that map gene expression data onto metabolic models of <em>Mycobacterium tuberculosis</em>, to read what a perturbation such as a drug is doing to the cell's metabolism. Not public yet.</p>
+    <p>Methods for mapping gene expression data onto metabolic models of <em>Mycobacterium tuberculosis</em>. Not public yet.</p>
   </div>
 
   <div class="item">
-    <h3>pyglpk</h3>
-    <p>A maintained fork of Thomas Finley's Python interface to the GNU Linear Programming Kit, updated for GLPK 5.0 and Python 3.</p>
-    <p class="links"><a href="https://github.com/cgaray/pyglpk">Source</a></p>
-  </div>
-
-  <div class="item">
-    <h3>Open-source contributions</h3>
-    <p>A macOS build fix for the <code>vt</code> variant tool in <a href="https://github.com/bioconda/bioconda-recipes/pull/10452">bioconda</a>.</p>
+    <h3>bioconda</h3>
+    <p>A macOS build fix for the <code>vt</code> recipe in <a href="https://github.com/bioconda/bioconda-recipes/pull/10452">bioconda</a>.</p>
   </div>
 
   <h2>Optimization</h2>
 
   <div class="item">
     <h3>feasible</h3>
-    <p>A pure-Rust solver for linear, quadratic and mixed-integer programs, with no unsafe code and no C dependencies. It runs natively, from Python, and in the browser as WebAssembly.</p>
+    <p>A solver for linear, quadratic and mixed-integer programs, written in Rust with no C dependencies. It runs natively, from Python, and in the browser.</p>
     <p class="links"><a href="https://github.com/cgaray/feasible">Source</a><a href="https://cgaray.github.io/feasible/">Browser playground</a><a href="https://crates.io/crates/feasible">crates.io</a></p>
   </div>
 
   <div class="item">
     <h3>solver-arena</h3>
-    <p>A reproducible benchmark of open-source LP, QP and MIP solvers, scored on verified correctness and solve time.</p>
+    <p>Benchmarks of open-source LP, QP and MIP solvers. Every result is checked for correctness before it is timed.</p>
     <p class="links"><a href="https://github.com/cgaray/solver-arena">Source</a></p>
   </div>
 
